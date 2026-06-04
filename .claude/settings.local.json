@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import ast; ast.parse\\(open\\('game.py'\\).read\\(\\)\\); print\\('Syntaxe OK'\\)\")",
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(where git *)",
+      "PowerShell(gh auth status 2>&1)"
+    ]
+  }
+}
